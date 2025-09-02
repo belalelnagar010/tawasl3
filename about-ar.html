@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="images/logo.png" type="image/x-icon">
+
+  <title>تواصل – من نحن</title>
+
+  <!-- Bootstrap 5 (يفضل إضافة نسخة RTL لو متاحة، وإلا الكود أدناه يعالج الاتجاه) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style-ar.css">
+  <link rel="stylesheet" href="css/about.css">
+  <style>
+    /** some reset css ***/
+    #mission-vision .deco-bl 
+    {
+      right:0;
+      left:unset;
+    }
+    #mission-vision .deco-tr
+    {
+      right:unset;
+      left:0
+    }
+    .val-deco-tr
+    {
+        right:unset;
+      left:0
+    }
+    .values-list h4::before {
+     right: 0;
+     left:unset
+    }
+    .values-list li h4
+    {
+      padding-right:20px;
+    }
+  </style>
+</head>
+
+<body class="bg-white">
+
+  <!-- Header -->
+  <header class="position-fixed top-0 start-0 end-0 py-3" style="background: transparent;">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg py-0 px-4">
+
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html" aria-label="تواصل">
+          <img src="images/logo.png" alt="Tawasol" height="40">
+        </a>
+
+        <!-- Mobile toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="فتح القائمة">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto gap-lg-4 fw-semibold">
+             <li class="nav-item"><a class="nav-link" href="index-ar.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="product-ar.html">المنتجات</a></li>
+          <li class="nav-item"><a class="nav-link" href="about-ar.html">عنّا</a></li>
+          <li class="nav-item"><a class="nav-link" href="blogs-ar.html">المدونات</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact-ar.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="d-flex align-items-center overflow-hidden about" style="padding-top:5.5rem;">
+    <div class="container">
+      <div class="text-center" style="z-index: 5;">
+        <h1 class="hero-title display-5 display-md-3 fw-bold mb-3">من نحن</h1>
+        <p>من نحن – وما قصتنا وما هي رؤيتنا</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Mission / Vision / Values ========== -->
+  <section id="mission-vision" class="mv-section">
+    <div class="mv-container">
+      <h2 class="mv-head">رسالتنا ورؤيتنا وقيمنا</h2>
+
+      <div class="mv-grid">
+        <!-- Mission -->
+        <article class="mv-card is-mission" style="--accent:#0d4bb3;">
+          <header class="mv-header">
+            <h3 class="mv-title">رسالتنا</h3>
+          </header>
+          <p class="mv-text">
+            في «تواصل تكنولوجيز»، رسالتنا هي تمكين كل صوت – منطوق أو غير منطوق.
+            نصنع تقنيات متعاطفة ومتجذّرة ثقافيًا، بحيث لا يُقصى أي فرد بسبب إعاقة أو ظرف؛
+            ليُسمَع صوته بلغته ولهجته وهويته الثقافية.
+          </p>
+          <img src="images/goal-icon.png" alt="" aria-hidden="true" class="mv-deco deco-bl">
+        </article>
+
+        <!-- Vision -->
+        <article class="mv-card is-vision" style="--accent:#0d4bb3;">
+          <header class="mv-header">
+            <h3 class="mv-title">رؤيتنا</h3>
+          </header>
+          <p class="mv-text">
+            نتخيّل عالمًا تكون فيه القدرة على التواصل حقًا للجميع، دون حواجز لغوية أو ثقافية أو جسدية.
+            نبدأ من المجتمعات العربية، ونلتزم بحلول شاملة متجذّرة ثقافيًا تمكّن الناس في المناطق الأقل حظًا حول العالم.
+            رؤيتنا عالمية، وجذرها الإيمان بأن لكل إنسان صوتًا يستحق أن يُسمع.
+          </p>
+          <img src="images/eye-icon.png" alt="" aria-hidden="true" class="mv-deco deco-tr">
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Values (list + core cards) ========== -->
+  <section id="values" class="values-section">
+    <div class="mv-container">
+      <div class="mv-card val-card" style="--accent:#0d4bb3;">
+        <header class="mv-header">
+          <h3 class="mv-title">قيمنا</h3>
+        </header>
+
+        <ul class="values-list">
+          <li>
+            <h4>التواصل حق وليس امتيازًا</h4>
+            <p>نؤمن بأن لكل شخص الحق في التعبير عن نفسه — وليس فقط أولئك الذين يملكون الإمكانات أو الوصول أو القدرة.</p>
+          </li>
+          <li>
+            <h4>ابتكار تقوده الثقافة</h4>
+            <p>نبني أدوات مستلهمة من عمق اللغة العربية والواقع الثقافي المعيش — وليس قوالب جاهزة.</p>
+          </li>
+          <li>
+            <h4>تنوع داخل فريقنا</h4>
+            <p>نحن نجسد ما ندافع عنه. فريقنا متعدد الثقافات يجلب معه منظورًا وشغفًا وتعاطفًا عميقًا.</p>
+          </li>
+          <li>
+            <h4>تعاون له هدف</h4>
+            <p>نصنع الحلول بالشراكة — مع الأخصائيين، والأهالي، والمطورين، والمستخدمين.</p>
+          </li>
+          <li>
+            <h4>التكنولوجيا من أجل الخير</h4>
+            <p>كل ميزة يجب أن تمكّن أو تصل أو ترتقي بالإنسان. لا نبني التقنية لأجل التقنية — بل لأجل البشر.</p>
+          </li>
+        </ul>
+
+        <img src="images/gem.png" alt="" aria-hidden="true" class="mv-deco val-deco-tr">
+
+        <!-- Core Values Cards -->
+        <section id="core-values" class="values-wrap">
+          <div class="values-grid">
+
+            <!-- التعاطف -->
+            <article class="v-card"
+              style="--bg:#ecf7fb; --accent:#77c0d9; --accent-r:119; --accent-g:192; --accent-b:217;">
+              <span class="v-halo" aria-hidden="true"></span>
+              <div class="v-icon">
+                <span class="bubble" aria-hidden="true"></span>
+                <img src="/images/value1.png" alt="أيقونة التعاطف">
+              </div>
+              <h3 class="v-title">التعاطف</h3>
+              <p class="v-text">
+                نصغي بعمق للأطفال والأُسر والمهنيين — ونصمّم وفي القلب خبراتهم المعيشة.
+              </p>
+            </article>
+
+            <!-- الشمولية -->
+            <article class="v-card"
+              style="--bg:#fff4db; --accent:#f0c54b; --accent-r:240; --accent-g:197; --accent-b:75;">
+              <span class="v-halo" aria-hidden="true"></span>
+              <div class="v-icon">
+                <span class="bubble" aria-hidden="true"></span>
+                <img src="/images/value2.png" alt="أيقونة الشمولية">
+              </div>
+              <h3 class="v-title">الشمولية</h3>
+              <p class="v-text">
+                نحتفي بالتنوع اللغوي والثقافي، ونضمن أن تعكس أدواتنا أصوات كل مجتمع.
+              </p>
+            </article>
+
+            <!-- التنوع الثقافي -->
+            <article class="v-card"
+              style="--bg:#ffe6f1; --accent:#f3a4c5; --accent-r:243; --accent-g:164; --accent-b:197;">
+              <span class="v-halo" aria-hidden="true"></span>
+              <div class="v-icon">
+                <span class="bubble" aria-hidden="true"></span>
+                <img src="/images/value3.png" alt="أيقونة التنوع الثقافي">
+              </div>
+              <h3 class="v-title">التنوع الثقافي</h3>
+              <p class="v-text">
+                نفخر بفريق متعدد البلدان واللهجات والمنظورات؛ ثراءٌ يُلهم حلولنا.
+              </p>
+            </article>
+
+            <!-- الابتكار -->
+            <article class="v-card"
+              style="--bg:#ffe1eb; --accent:#f58ab0; --accent-r:245; --accent-g:138; --accent-b:176;">
+              <span class="v-halo" aria-hidden="true"></span>
+              <div class="v-icon">
+                <span class="bubble" aria-hidden="true"></span>
+                <img src="/images/value4.png" alt="أيقونة الابتكار">
+              </div>
+              <h3 class="v-title">الابتكار</h3>
+              <p class="v-text">
+                ن push الحدود كي نخدم الإنسان بتقنية ذات معنى وسهلة الوصول.
+              </p>
+            </article>
+
+            <!-- النزاهة -->
+            <article class="v-card"
+              style="--bg:#e9f7ff; --accent:#8fd1ff; --accent-r:143; --accent-g:209; --accent-b:255;">
+              <span class="v-halo" aria-hidden="true"></span>
+              <div class="v-icon">
+                <span class="bubble" aria-hidden="true"></span>
+                <img src="/images/value5.png" alt="أيقونة النزاهة">
+              </div>
+              <h3 class="v-title">النزاهة</h3>
+              <p class="v-text">
+                نعمل بشفافية ومسؤولية أخلاقية، مع أولوية دائمة للإنسان.
+              </p>
+            </article>
+
+            <!-- التعاون -->
+            <article class="v-card"
+              style="--bg:#fff1cc; --accent:#ffd66e; --accent-r:255; --accent-g:214; --accent-b:110;">
+              <span class="v-halo" aria-hidden="true"></span>
+              <div class="v-icon">
+                <span class="bubble" aria-hidden="true"></span>
+                <img src="/images/value6.png" alt="أيقونة التعاون">
+              </div>
+              <h3 class="v-title">التعاون</h3>
+              <p class="v-text">
+                نبني جسورًا بين الخبراء والأهالي والمصممين والمجتمعات — فالأثر الحقيقي يولد من العمل الجماعي.
+              </p>
+            </article>
+
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Our Products ========== -->
+  <section id="our-products" class="products-wrap">
+    <div class="products-container">
+      <h2 class="products-head">منتجاتنا</h2>
+
+      <div class="products-grid">
+        <!-- اليوم نركز على -->
+        <article class="product-card is-left">
+          <h3 class="product-title">اليوم نركّز على</h3>
+          <ul class="product-list">
+            <li>أدوات تواصل بديل ومعزِّز (AAC) باللهجات العربية</li>
+            <li>تطبيقات علاج النطق واللغة</li>
+            <li>أدوات موجّهة للأخصائيين والأُسر</li>
+          </ul>
+          <p class="product-note">كلها متجذّرة ثقافيًا، محورها الإنسان، وشاملة</p>
+        </article>
+
+        <!-- القادم قريبًا -->
+        <article class="product-card is-right">
+          <h3 class="product-title">القادم قريبًا…</h3>
+          <ul class="product-list">
+            <li>محتوى تعليمي شامل (رقمي + مادّي)</li>
+            <li>ألعاب علاجية وأدوات مساعدة متوائمة ثقافيًا</li>
+            <li>ورش مجتمعية وتدريب مهني</li>
+            <li>مدونة ومحتوى يُمكّن الأهالي والمهنيين</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Our Story ========== -->
+  <section id="our-story" class="story-wrap">
+    <div class="story-container">
+      <h2 class="story-head">قصتنا</h2>
+
+      <div class="story-panels" aria-label="الجدول الزمني لقصتنا">
+        <!-- 1 -->
+        <article class="panel" data-step="1">
+          <div class="cap"><h3 class="cap-title">الشعور</h3></div>
+          <div class="content">
+            <h4>الشعور</h4>
+            <p>بدأ الأمر بشعور لا يمكن تجاهله — فراغ هادئ حيث يجب أن تُسمع الأصوات.</p>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="panel" data-step="2">
+          <div class="cap"><h3 class="cap-title">الإحباط</h3></div>
+          <div class="content">
+            <h4>الإحباط</h4>
+            <p>عوائق، وأدوات لا تُشبه ثقافتنا، وأُسر تبحث عن إجابات أفضل.</p>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="panel" data-step="3">
+          <div class="cap"><h3 class="cap-title">البذرة</h3></div>
+          <div class="content">
+            <h4>البذرة</h4>
+            <p>في 2023 تغير شيء: «ماذا لو بنينا الأداة التي ننتظرها؟» تواصلنا مع مطوّر ومصمّم، ورسمنا أول مخطط بسيط.</p>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="panel" data-step="4">
+          <div class="cap"><h3 class="cap-title">الشرارة</h3></div>
+          <div class="content">
+            <h4>الشرارة</h4>
+            <p>تزايد الزخم. نماذج أولية، وآراء أخصائيين وأهالٍ — وابتسامات حقيقية.</p>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="panel" data-step="5">
+          <div class="cap"><h3 class="cap-title">الاسم</h3></div>
+          <div class="content">
+            <h4>الاسم</h4>
+            <p>اخترنا اسمًا يحمل قلب رسالتنا — صوتٌ يخص الجميع.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer pt-4">
+    <div class="container">
+      <!-- Top row -->
+      <div class="row g-4 align-items-start mb-5">
+        <!-- Logo + Lang + Social -->
+        <div class="d-flex justify-content-between">
+          <div class="gap-3">
+            <div class="d-flex align-items-center gap-3">
+              <img src="images/logo.png" alt="Tawasol" height="40">
+              <div class="d-flex align-items-center gap-2">
+                <img src="images/en.png" alt="AR" height="22">
+                <span>AR</span>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex gap-2">
+            <a href="#" class="social-icon" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-icon" aria-label="X"><i class="bi bi-x"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick links -->
+        <div class="col-6 col-lg-4">
+          <h6 class="fw-semibold">روابط سريعة</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#">الرئيسية</a></li>
+            <li><a href="#">منتجنا</a></li>
+            <li><a href="#">من نحن</a></li>
+            <li><a href="#">المدونة</a></li>
+            <li><a href="#">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <!-- Information -->
+        <div class="col-6 col-lg-4">
+          <h6 class="fw-semibold">معلومات</h6>
+          <ul class="list-unstyled small">
+            <li>(+653) 7654389</li>
+            <li>mail@edbyte</li>
+            <li>edubyte.com</li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="col-12 col-lg-4">
+          <div class="p-3 rounded-4 bg-info-subtle">
+            <h6 class="fw-semibold">النشرة البريدية</h6>
+            <form>
+              <input type="email" class="form-control mb-2" placeholder="البريد الإلكتروني">
+              <button type="submit" class="btn btn-primary w-100 rounded-pill">إرسال</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <hr>
+
+      <!-- Bottom row -->
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center small text-muted py-2">
+        <div>© 2024 جميع الحقوق محفوظة</div>
+        <div class="d-flex gap-3">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">شروط الخدمة</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+  // دعم التوسيع بالضغط على الموبايل (بديل للهوفر)
+  (function(){
+    const panels = Array.from(document.querySelectorAll('#our-story .panel'));
+    if (!panels.length) return;
+
+    const isTouch = window.matchMedia('(hover: none)').matches;
+
+    if (isTouch){
+      // فعّل أول كارت افتراضيًا
+      panels[2]?.classList.add('active');
+      panels.forEach(p=>{
+        p.addEventListener('click', ()=>{
+          panels.forEach(x=>x.classList.remove('active'));
+          p.classList.add('active');
+          // لو في سكرول أفقي، قرّب المختار للسنتر
+          p.scrollIntoView({behavior:'smooth', inline:'center', block:'nearest'});
+        }, {passive:true});
+      });
+    }
+  })();
+</script>
+
+</body>
+</html>

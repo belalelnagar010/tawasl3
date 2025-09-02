@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="images/logo.png" type="image/x-icon">
+
+  <title>صوتي – المنتج</title>
+
+  <!-- Bootstrap 5 RTL -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- ملفاتك -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="position-fixed top-0 start-0 end-0 py-3" style="background: transparent;">
+  <div class="container">
+    <nav class="navbar navbar-expand-lg py-0 px-4">
+      <!-- الشعار -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html" aria-label="تواصل">
+        <img src="images/logo.png" alt="Tawasol" height="40">
+      </a>
+
+      <!-- زر الموبايل -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="فتح/إغلاق القائمة">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- القائمة -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-lg-4 fw-semibold">
+            <li class="nav-item"><a class="nav-link" href="index-ar.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="product-ar.html">المنتجات</a></li>
+          <li class="nav-item"><a class="nav-link" href="about-ar.html">عنّا</a></li>
+          <li class="nav-item"><a class="nav-link" href="blogs-ar.html">المدونات</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact-ar.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- الهيرو -->
+<section class="hero">
+  <div class="container position-relative">
+    <div class="row align-items-center g-4">
+      <!-- النص -->
+      <div class="col-6 col-lg-6">
+        <h1 class="display-4 fw-bolder mb-3">تطبيق صوتي</h1>
+        <p class="lead mb-4">عبِّر بحريّة … نحن هنا لنستمع</p>
+        <button class="hero-cta">حمِّل الآن</button>
+      </div>
+
+      <!-- الصورة -->
+      <div class="col-6 col-lg-6 text-center">
+        <div class="hero-figure">
+          <img src="images/sawti-header-image.png" alt="عائلة تستخدم تطبيق صوتي">
+        </div>
+      </div>
+    </div>
+
+    <!-- بطاقة ديكورية منحنية -->
+    <div class="hero-curved-card"></div>
+  </div>
+</section>
+
+<!-- بطاقة: صُنع بعناية -->
+<section class="position-relative build-with-care" style="margin-top: -100px; z-index: 3;">
+  <div class="container">
+    <div class="bg-white shadow rounded-6 p-4 p-lg-5 d-flex flex-column flex-md-row align-items-center gap-4"
+         style="border-radius: 24px;">
+
+      <!-- أيقونة التطبيق -->
+      <div class="flex-shrink-0">
+        <img src="images/sawti-logo.png" alt="أيقونة تطبيق صوتي" style="width:200px; height:auto; border-radius:20%;">
+      </div>
+
+      <!-- نص وأزرار -->
+      <div class="flex-grow-1">
+        <h5 class="fw-bold">صُنع بعناية، يُستخدم بثقة</h5>
+        <p class="text-muted mb-4" style="max-width: 600px;">
+          «صوتي» هو تطبيق تواصُل بديل ومعزِّز للغة العربية (AAC) صُمّم ليمنح صوتًا للأطفال ذوي صعوبات النطق والتواصل.
+          يضع التطبيق إمكانية الوصول عبر اللهجات في المقام الأول، مع صور عالية الجودة وإخراج صوتي واضح،
+          بالإضافة إلى أدوات علاجية مستندة إلى أدلّة.
+        </p>
+
+        <div class="d-flex flex-wrap gap-2">
+          <a href="#" class="btn px-4 rounded-pill text-white" style="background-color:#16256F;">حمِّل التطبيق</a>
+          <a href="#" class="btn btn-outline-secondary px-4 rounded-pill">اطّلع على الأسعار</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- مميزات صوتي -->
+<section id="unique" class="py-5 bg-light">
+  <div class="container">
+    <h3 class="fw-semibold mb-2">ما الذي يجعل «صوتي» فريدًا؟</h3>
+    <p class="text-muted mb-4">
+      اكتشف المزايا والتجارب المتعددة لتطبيق «صوتي». خصِّص تجربتك وعبِّر عن ذاتك من خلال مجموعة ثيمات متنوعة.
+    </p>
+  </div>
+
+  <div class="chips-marquee">
+    <!-- المسار A (يسار) -->
+    <div class="chips-track chips-track--left" aria-hidden="true">
+      <div class="chip">دعم اللهجات</div>
+      <div class="chip">سهولة التنقّل بين الرموز</div>
+      <div class="chip">يعمل دون اتصال</div>
+      <div class="chip">إعدادات قابلة للتعديل</div>
+      <div class="chip">سِمات قابلة للتخصيص</div>
+      <div class="chip">أدوات للمعالجين</div>
+      <div class="chip">تخصيص ثقافي</div>
+      <div class="chip">لوحات قابلة للتحرير</div>
+
+      <!-- تكرار للّف المستمر -->
+      <div class="chip">دعم اللهجات</div>
+      <div class="chip">سهولة التنقّل بين الرموز</div>
+      <div class="chip">يعمل دون اتصال</div>
+      <div class="chip">إعدادات قابلة للتعديل</div>
+      <div class="chip">سِمات قابلة للتخصيص</div>
+      <div class="chip">أدوات للمعالجين</div>
+      <div class="chip">تخصيص ثقافي</div>
+      <div class="chip">لوحات قابلة للتحرير</div>
+    </div>
+
+    <!-- المسار B (يمين) -->
+    <div class="chips-track chips-track--right" aria-hidden="true">
+      <div class="chip chip--pink">تصميم شامل</div>
+      <div class="chip chip--sky">إخراج صوتي</div>
+      <div class="chip chip--purple">تجربة عربية أولًا</div>
+      <div class="chip chip--blue">متعدد اللهجات</div>
+      <div class="chip chip--pink">مناسب للوالدين</div>
+      <div class="chip chip--sky">جاهز للعلاج</div>
+      <div class="chip chip--purple">مكتبة رموز</div>
+      <div class="chip chip--blue">جاهز دون إنترنت</div>
+
+      <!-- تكرار -->
+      <div class="chip chip--pink">تصميم شامل</div>
+      <div class="chip chip--sky">إخراج صوتي</div>
+      <div class="chip chip--purple">تجربة عربية أولًا</div>
+      <div class="chip chip--blue">متعدد اللهجات</div>
+      <div class="chip chip--pink">مناسب للوالدين</div>
+      <div class="chip chip--sky">جاهز للعلاج</div>
+      <div class="chip chip--purple">مكتبة رموز</div>
+      <div class="chip chip--blue">جاهز دون إنترنت</div>
+    </div>
+  </div>
+</section>
+
+<!-- معاينة صوتي (السلايدر الدوّار) -->
+<section id="preview" class="py-5 bg-white">
+  <div class="container">
+    <h3 class="fw-semibold mb-2">معاينة تطبيق «صوتي»</h3>
+    <p class="text-muted mb-4">استكشف عدة ثيمات. اسحب أو استخدم الأسهم للدوران.</p>
+
+    <div class="preview-rotor" aria-label="عارض ثيمات صوتي">
+      <div class="preview-stage">
+        <figure class="preview-card is-left"><div class="screen"><img src="images/preview.png" alt=""></div></figure>
+        <figure class="preview-card is-center"><div class="screen"><img src="images/preview.png" alt=""></div></figure>
+        <figure class="preview-card is-right"><div class="screen"><img src="images/preview.png" alt=""></div></figure>
+      </div>
+
+      <div class="preview-dots" role="tablist" aria-label="اختيار الإطارات"></div>
+    </div>
+  </div>
+</section>
+
+<!-- قصة صوتي -->
+<section id="sawti-story" class="py-5">
+  <div class="container">
+    <h3 class="fw-bold mb-2">قصة «صوتي»</h3>
+    <p class="text-muted mb-4">
+      انطلق في رحلتنا واكتشف كيف وُلد «صوتي». اقلب يمينًا ويسارًا كما لو كنت تقرأ كتابًا حقيقيًا.
+    </p>
+
+    <div class="story-book">
+      <div class="book-stage">
+        <!-- صفحتان ثابتتان -->
+        <img class="page page-left"  alt="الصفحة اليسرى">
+        <img class="page page-right" alt="الصفحة اليمنى">
+        <!-- ورقة القلب المتحركة تُضاف برمجيًا -->
+      </div>
+
+      <div class="book-controls">
+        <button class="btn-icon book-next" type="button" aria-label="التالي"><span class="sr-only">التالي</span></button>
+        <button class="btn-icon book-prev" type="button" aria-label="السابق"><span class="sr-only">السابق</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- الفوتر -->
+<footer class="footer pt-4">
+  <div class="container">
+    <!-- أعلى الفوتر -->
+    <div class="row g-4 align-items-start mb-5">
+      <div class="d-flex justify-content-between">
+        <div class="gap-3">
+          <div class="d-flex align-items-center gap-3">
+            <img src="images/logo.png" alt="Tawasol" height="40">
+            <div class="d-flex align-items-center gap-2">
+              <img src="images/en.png" alt="EN" height="22">
+              <span>EN</span>
+              <i class="bi bi-chevron-down small"></i>
+            </div>
+          </div>
+        </div>
+        <!-- سوشيال -->
+        <div class="d-flex gap-2">
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="#" class="social-icon" aria-label="X"><i class="bi bi-x"></i></a>
+        </div>
+      </div>
+
+      <!-- روابط سريعة -->
+      <div class="col-6 col-lg-4">
+        <h6 class="fw-semibold">روابط سريعة</h6>
+        <ul class="list-unstyled small">
+          <li><a href="#">الرئيسية</a></li>
+          <li><a href="#">المنتجات</a></li>
+          <li><a href="#">من نحن</a></li>
+          <li><a href="#">المدونات</a></li>
+          <li><a href="#">اتصل بنا</a></li>
+        </ul>
+      </div>
+
+      <!-- معلومات -->
+      <div class="col-6 col-lg-4">
+        <h6 class="fw-semibold">معلومات</h6>
+        <ul class="list-unstyled small">
+          <li>(+653) 7654389</li>
+          <li>mail@edbyte</li>
+          <li>edubyte.com</li>
+        </ul>
+      </div>
+
+      <!-- النشرة البريدية -->
+      <div class="col-12 col-lg-4">
+        <div class="p-3 rounded-4 bg-info-subtle">
+          <h6 class="fw-semibold">النشرة البريدية</h6>
+          <form>
+            <input type="email" class="form-control mb-2" placeholder="البريد الإلكتروني">
+            <button type="submit" class="btn btn-primary w-100 rounded-pill">اشترك</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- أسفل الفوتر -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center small text-muted py-2">
+      <div>حقوق النشر © 2024. جميع الحقوق محفوظة.</div>
+      <div class="d-flex gap-3">
+        <a href="#">سياسة الخصوصية</a>
+        <a href="#">شروط الخدمة</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// ألوان الفريم (المربعات الصغيرة تحت المعاينة)
+const PREVIEW_FRAMES = ['#4c0d83', '#d931b3', '#55c8ff', '#3b6cff', '#41e0c1'];
+
+(function enhancePreviewRotor(){
+  const stage    = document.querySelector('#preview .preview-stage');
+  const cards    = Array.from(stage.querySelectorAll('.preview-card'));
+  const dotsWrap = document.querySelector('#preview .preview-dots');
+  if (!stage || cards.length !== 3) return;
+
+  const wrap = (n,len)=>((n%len)+len)%len;
+
+  let idx = 0;
+  let animating = false;
+  const DURATION = 360;
+
+  PREVIEW_FRAMES.forEach((color, i)=>{
+    const dot = document.createElement('div');
+    dot.className = 'preview-dot';
+    dot.style.color = color;
+    dot.style.backgroundColor = color;
+    dot.setAttribute('role','tab');
+    dot.setAttribute('aria-label',`إطار ${i+1}`);
+    dot.addEventListener('click', ()=>goTo(i));
+    dotsWrap.appendChild(dot);
+  });
+  const dots = Array.from(dotsWrap.querySelectorAll('.preview-dot'));
+
+  function paint(){
+    const L = PREVIEW_FRAMES[wrap(idx-1, PREVIEW_FRAMES.length)];
+    const C = PREVIEW_FRAMES[wrap(idx,   PREVIEW_FRAMES.length)];
+    const R = PREVIEW_FRAMES[wrap(idx+1, PREVIEW_FRAMES.length)];
+    const trip = [L,C,R];
+
+    cards.forEach((card,i)=>{
+      card.style.setProperty('--frame', trip[i]);
+    });
+
+    dots.forEach((d,i)=> d.classList.toggle('active', i === idx));
+  }
+
+  function animate(dir){
+    if (animating) return; animating = true;
+    const toNext = { 'is-left':'is-right', 'is-center':'is-left', 'is-right':'is-center' };
+    const toPrev = { 'is-left':'is-center', 'is-center':'is-right', 'is-right':'is-left' };
+    const mapper = dir==='next' ? toNext : toPrev;
+
+    cards.forEach(card=>{
+      const cls = ['is-left','is-center','is-right'].find(c=>card.classList.contains(c));
+      card.classList.remove('is-left','is-center','is-right');
+      card.classList.add(mapper[cls]);
+    });
+
+    setTimeout(()=>{
+      idx = wrap(idx + (dir==='next'?1:-1), PREVIEW_FRAMES.length);
+      paint(); animating = false;
+    }, DURATION);
+  }
+
+  function goTo(targetIdx){
+    if (targetIdx === idx || animating) return;
+    idx = wrap(targetIdx, PREVIEW_FRAMES.length);
+    paint();
+  }
+
+  paint();
+})();
+</script>
+
+<script>
+(function(){
+  // غيّر المسارات حسب صورك إن لزم
+  const pages = [
+    'images/story-ar/page-1-1.png','images/story-ar/page-1-2.png',
+    'images/story/page-1-number.png','images/story/page-1.png',
+    'images/story/page-2-number.png','images/story/page-2.png',
+    'images/story/page-3-number.png','images/story/page-3.png',
+    'images/story/page-4-number.png','images/story/page-4.png',
+    'images/story/page-5-number.png','images/story/page-5.png',
+    'images/story/page-6-number.png','images/story/page-6.png',
+    'images/story/page-7-number.png','images/story/page-7.png',
+    'images/story/page-8-number.png','images/story/page-8.png',
+  ];
+
+  if (pages.length % 2 !== 0)
+    pages.push('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200"></svg>');
+
+  const stage   = document.querySelector('#sawti-story .book-stage');
+  const leftEl  = stage.querySelector('.page-left');
+  const rightEl = stage.querySelector('.page-right');
+  const prevBtn = document.querySelector('#sawti-story .book-prev');
+  const nextBtn = document.querySelector('#sawti-story .book-next');
+
+  let index = 0; // يشير دائمًا لصفحة اليمين
+
+  function render(){
+    leftEl.src  = pages[index];
+    rightEl.src = pages[index+1];
+    prevBtn.disabled = (index === 0);
+    nextBtn.disabled = (index + 2 >= pages.length);
+  }
+
+  function goNext(){
+    if (index + 2 >= pages.length) return;
+    const leaf = document.createElement('div');
+    leaf.className = 'leaf turn-from-right';
+    const front = document.createElement('div');
+    const back  = document.createElement('div');
+    front.className = 'side front';
+    back.className  = 'side back';
+    front.style.backgroundImage = `url("${pages[index+1]}")`;
+    back.style.backgroundImage  = `url("${pages[index+2]}")`;
+    back.style.transform = 'rotateY(180deg)';
+    leaf.appendChild(front); leaf.appendChild(back); stage.appendChild(leaf);
+    leaf.addEventListener('animationend', () => { index += 2; render(); leaf.remove(); }, { once:true });
+  }
+
+  function goPrev(){
+    if (index - 2 < 0) return;
+    const leaf = document.createElement('div');
+    leaf.className = 'leaf turn-from-left';
+    const front = document.createElement('div');
+    const back  = document.createElement('div');
+    front.className = 'side front';
+    back.className  = 'side back';
+    front.style.backgroundImage = `url("${pages[index]}")`;
+    back.style.backgroundImage  = `url("${pages[index-1]}")`;
+    back.style.transform = 'rotateY(180deg)';
+    leaf.appendChild(front); leaf.appendChild(back); stage.appendChild(leaf);
+    leaf.addEventListener('animationend', () => { index -= 2; render(); leaf.remove(); }, { once:true });
+  }
+
+  nextBtn.addEventListener('click', goNext);
+  prevBtn.addEventListener('click', goPrev);
+
+  window.addEventListener('keydown', (e)=>{
+    if (e.key === 'ArrowRight') goNext();
+    if (e.key === 'ArrowLeft')  goPrev();
+  });
+
+  // سوايب للموبايل
+  (function addSwipe(el){
+    let sx=0, dx=0, touching=false;
+    el.addEventListener('touchstart', (e)=>{ touching=true; sx=e.touches[0].clientX; }, {passive:true});
+    el.addEventListener('touchmove',  (e)=>{ if(!touching) return; dx=e.touches[0].clientX - sx; }, {passive:true});
+    el.addEventListener('touchend',   ()=>{ touching=false; if (Math.abs(dx) > 40){ if (dx < 0) goNext(); else goPrev(); } sx=dx=0; });
+  })(stage);
+
+  render();
+})();
+</script>
+
+</body>
+</html>
